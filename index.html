@@ -320,19 +320,19 @@ html{scroll-behavior:smooth}
     </label><label style="color:#ffb03a;font-size:13px;font-weight:700">Time<input required type="time" id="aTime" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#1b2c3f;color:#fff;font-size:15px;color-scheme:dark;border-color:rgba(255,90,60,.55)">
    </div>
    <textarea id="aMsg" rows="3" placeholder="What do you need? (optional)" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px;resize:vertical"></textarea>
+   <div id="apptDone" style="display:none;background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.5);color:#b9f5cd;padding:14px 16px;border-radius:12px;font-size:15px"></div>
    <button class="btn" type="submit" style="padding:15px;border:0;border-radius:12px;background:#ff5a3c;color:#fff;font-size:16px;font-weight:700;cursor:pointer">Book via WhatsApp</button>
   </form>
  </div>
 </section>
 <script>
 document.getElementById('apptForm').addEventListener('submit',function(e){e.preventDefault();
- var t='Hello Masud, I want to book an appointment.
-Name: '+aName.value+'
-Service: '+aService.value+'
-Date: '+aDate.value+'
-Time: '+aTime.value+(aMsg.value?'
-Details: '+aMsg.value:'');
- window.open('https://wa.me/8801604241024?text='+encodeURIComponent(t),'_blank');});
+ var v=function(id){return document.getElementById(id).value;};
+ var t='Hello Masud, I want to book an appointment.\nName: '+v('aName')+'\nService: '+v('aService')+'\nDate: '+v('aDate')+'\nTime: '+v('aTime')+(v('aMsg')?'\nDetails: '+v('aMsg'):'');
+ var url='https://wa.me/8801604241024?text='+encodeURIComponent(t);
+ var d=document.getElementById('apptDone');d.style.display='block';
+ d.innerHTML='Thanks, '+v('aName')+'! Your appointment request is ready. <a href="'+url+'" target="_blank" style="color:#25d366;font-weight:700">Tap here to send it on WhatsApp</a>';
+ window.open(url,'_blank');});
 </script>
 <section class="contact" id="contact">
     <div class="wrap">
