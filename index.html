@@ -50,13 +50,13 @@ h1{font-size:44px;line-height:1.18;font-weight:850;letter-spacing:-.035em;margin
 .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.28);color:#eef2f5}
 .btn.ghost:hover{border-color:var(--red2)}
 .portrait-stage{position:relative;height:590px;align-self:end}
-.red-circle{position:absolute;left:50%;top:24px;width:520px;height:520px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 42%,#ff684c 0,#f0442e 52%,#c92c1b 100%);box-shadow:0 0 0 1px rgba(240,68,46,.2),0 28px 80px rgba(240,68,46,.16)}
+.red-circle{display:none;position:absolute;left:50%;top:24px;width:520px;height:520px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 42%,#ff684c 0,#f0442e 52%,#c92c1b 100%);box-shadow:0 0 0 1px rgba(240,68,46,.2),0 28px 80px rgba(240,68,46,.16)}
 .red-circle:before,.red-circle:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(240,68,46,.42)}
 .red-circle:before{inset:-17px}
 .red-circle:after{inset:-36px;border-color:rgba(240,68,46,.18)}
-.portrait{position:absolute;z-index:2;left:50%;top:35px;width:520px;height:520px;max-width:none;transform:translateX(-50%);border-radius:24px;object-fit:cover;object-position:center;box-shadow:0 22px 44px rgba(0,0,0,.32)}
+.portrait{position:absolute;z-index:2;left:50%;top:15px;width:560px;height:560px;max-width:none;transform:translateX(-50%);object-fit:cover;object-position:center;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 54%,transparent 94%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 54%,transparent 94%)}
 .skill-strip{position:absolute;z-index:4;left:0;right:0;bottom:0;border-top:1px solid rgba(255,255,255,.045);background:rgba(13,21,30,.94)}
-.skill-strip .wrap{height:58px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#93a7b8;font-size:13px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.skill-strip .wrap{height:58px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#a9bccb;font-size:13px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
 
 /* About — service list left, copy and real stats right */
 .about{background:var(--bg2);padding:78px 0 84px}
@@ -103,7 +103,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .hello-copy:before{display:none}
   .hero-grid{grid-template-columns:1fr 1fr;min-height:610px}
   .hello{font-size:34px}.name{font-size:25px}h1{font-size:38px}
-  .portrait-stage{height:540px}.red-circle{width:470px;height:470px;top:24px}.portrait{width:470px;height:470px;top:35px;border-radius:22px}
+  .portrait-stage{height:540px}.red-circle{width:470px;height:470px;top:24px}.portrait{width:510px;height:510px;top:15px}
   .about-grid{grid-template-columns:260px 1fr;gap:56px}
   .project-grid{grid-template-columns:1fr 1fr}
 }
@@ -116,7 +116,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .intro{font-size:14px;margin-top:16px}.actions{margin-top:22px}.btn{min-height:36px;padding:8px 16px}
   .portrait-stage{height:400px;margin-top:24px}
   .red-circle{width:366px;height:366px;top:18px}
-  .portrait{width:366px;height:366px;top:17px;border-radius:20px}
+  .portrait{width:400px;height:400px;top:0}
   .skill-strip{position:relative}
   .skill-strip .wrap{height:52px;justify-content:flex-start;overflow:hidden;font-size:12px}
   .skill-strip span:nth-child(n+5){display:none}
