@@ -326,7 +326,7 @@ html{scroll-behavior:smooth}
 
 <script>
 (function(){
- var h=new Date().getHours(),g=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+ var h=new Date().getHours(),g=(h>=5&&h<12)?'Good morning':(h>=12&&h<17)?'Good afternoon':(h>=17)?'Good evening':'Hello, night owl';
  var el=document.getElementById('greet');if(el)el.innerHTML=g+'<b>.</b>';
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  var c=document.getElementById('confetti'),x=c.getContext('2d');
