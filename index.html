@@ -171,6 +171,7 @@ html{scroll-behavior:smooth}
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="#appointment">Appointment</a>
         <a href="#contact">Contacts</a>
       </div>
       <div class="socials">
@@ -300,6 +301,35 @@ html{scroll-behavior:smooth}
    </div>
  </div>
 </section>
+
+<section id="appointment" style="padding:88px 0;background:#0e1721">
+ <div class="wrap" style="max-width:640px">
+  <h2 style="text-align:center">Book an Appointment</h2>
+  <p style="text-align:center;color:#a9bccb;margin:14px 0 30px">Pick a date and time — your request will open in WhatsApp, ready to send.</p>
+  <form id="apptForm" style="display:grid;gap:14px">
+   <input required id="aName" placeholder="Your name" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px">
+   <select id="aService" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px">
+    <option>Website Development</option><option>Management System</option><option>Digital Marketing</option><option>Other</option>
+   </select>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+    <input required type="date" id="aDate" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px;color-scheme:dark">
+    <input required type="time" id="aTime" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px;color-scheme:dark">
+   </div>
+   <textarea id="aMsg" rows="3" placeholder="What do you need? (optional)" style="padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#101c29;color:#fff;font-size:15px;resize:vertical"></textarea>
+   <button class="btn" type="submit" style="padding:15px;border:0;border-radius:12px;background:#ff5a3c;color:#fff;font-size:16px;font-weight:700;cursor:pointer">Book via WhatsApp</button>
+  </form>
+ </div>
+</section>
+<script>
+document.getElementById('apptForm').addEventListener('submit',function(e){e.preventDefault();
+ var t='Hello Masud, I want to book an appointment.
+Name: '+aName.value+'
+Service: '+aService.value+'
+Date: '+aDate.value+'
+Time: '+aTime.value+(aMsg.value?'
+Details: '+aMsg.value:'');
+ window.open('https://wa.me/8801604241024?text='+encodeURIComponent(t),'_blank');});
+</script>
 <section class="contact" id="contact">
     <div class="wrap">
       <h2 class="section-title">Contacts</h2>
