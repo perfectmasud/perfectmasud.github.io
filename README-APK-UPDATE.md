@@ -13,7 +13,8 @@ proxies the current files from `site/downloads/` with attachment
 headers on an unclaimed host. Never point portfolio APK buttons back
 at btebresultbd.com, btebresultbd.pages.dev, or jinnahschoolbd domains.
 
-Current versions are in `apk-manifest.json` in this repo; the portfolio
+Current versions: BTEB Result BD v1.0.7; Jinnah School BD v1.0.10.
+They are recorded in `apk-manifest.json` in this repo; the portfolio
 buttons read that file and show the version automatically.
 
 When a new APK is built:
