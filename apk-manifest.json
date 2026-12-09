@@ -1,11 +1,11 @@
 {
   "bteb": {
     "name": "BTEB Result BD",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "url": "https://masud-apk-downloads.agrimasud-bd.workers.dev/bteb-result-bd.apk",
     "file": "site/downloads/bteb-result-bd.apk",
     "bytes": 2410291,
-    "sha256": "37eb706530b3a905048672ebbef0bc4704fbe8170427d3fc41122a56c42b78a5"
+    "sha256": "12ed5d7a04d774faa1d35f908bc3065782a78d2ba410f3ec74e4fc96b25aa603"
   },
   "jinnah": {
     "name": "Jinnah School BD",
