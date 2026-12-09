@@ -2,7 +2,7 @@
   "bteb": {
     "name": "BTEB Result BD",
     "version": "1.0.5",
-    "url": "https://btebresultbd.com/downloads/bteb-result-bd.apk",
+    "url": "https://masud-apk-downloads.agrimasud-bd.workers.dev/bteb-result-bd.apk",
     "file": "site/downloads/bteb-result-bd.apk",
     "bytes": 2410291,
     "sha256": "00d7a9a6b0ec8311c8e1396666787f651e88731a29c19675254d94e602a21d77"
@@ -10,7 +10,7 @@
   "jinnah": {
     "name": "Jinnah School BD",
     "version": "1.0.10",
-    "url": "https://btebresultbd.com/downloads/jinnah-school-bd.apk",
+    "url": "https://masud-apk-downloads.agrimasud-bd.workers.dev/jinnah-school-bd.apk",
     "file": "site/downloads/jinnah-school-bd.apk",
     "bytes": 3814302,
     "sha256": "c6f9b79cb849f080e349ed12f9ff2afed9231b015dedcd3683d3149a32293f0a"

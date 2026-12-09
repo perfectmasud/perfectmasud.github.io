@@ -1,8 +1,17 @@
 # APK download update (portfolio)
 
 Stable download URLs (never change these links):
-- BTEB Result BD: https://btebresultbd.com/downloads/bteb-result-bd.apk
-- Jinnah School BD: https://btebresultbd.com/downloads/jinnah-school-bd.apk
+- BTEB Result BD: https://masud-apk-downloads.agrimasud-bd.workers.dev/bteb-result-bd.apk
+- Jinnah School BD: https://masud-apk-downloads.agrimasud-bd.workers.dev/jinnah-school-bd.apk
+
+Why workers.dev: `btebresultbd.com` is claimed by the BTEB app's
+Android App Link (autoVerify), so linking straight to
+`btebresultbd.com/downloads/*.apk` opens the installed app's blank
+WebView instead of downloading — for BOTH APKs. The
+`masud-apk-downloads` Worker (`bteb-result-bd/worker/apk-downloads.js`)
+proxies the current files from `site/downloads/` with attachment
+headers on an unclaimed host. Never point portfolio APK buttons back
+at btebresultbd.com, btebresultbd.pages.dev, or jinnahschoolbd domains.
 
 Current versions are in `apk-manifest.json` in this repo; the portfolio
 buttons read that file and show the version automatically.
